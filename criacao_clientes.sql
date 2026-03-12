@@ -1,5 +1,5 @@
 #criacao_clientes.sql
-#Versão 1- Estrutura inicial da tabela de clientes
+#Versão 2- Adicionada coluna de data de cadastro
 
 CREATE TABLE clientes (
     id_cliente INT PRIMARY KEY,
@@ -9,5 +9,7 @@ CREATE TABLE clientes (
     endereco_cliente TEXT,
     cidade_cliente VARCHAR(50),
     estado_cliente CHAR(2),
-    cep_cliente VARCHAR(10)
+    cep_cliente VARCHAR(10),
+    -- Nova coluna adicionada
+    data_cadastro_cliente DATE NOT NULL
 );
